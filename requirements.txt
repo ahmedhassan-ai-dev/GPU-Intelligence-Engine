@@ -1,0 +1,8 @@
+﻿pyspark==4.0.1
+pandas
+numpy
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+pyarrow
